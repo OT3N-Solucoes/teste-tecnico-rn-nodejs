@@ -4,8 +4,6 @@ App de motoristas de entrega em **React Native (Expo) + TypeScript**, com API em
 
 O projeto simula um produto em produção: há chamados abertos por usuários e funcionalidades na fila. Seu trabalho é diagnosticar e corrigir os problemas, implementar o que falta e registrar suas decisões. Não reescreva a aplicação do zero.
 
-**Tempo: no máximo 5 horas.** Ao chegar no limite, pare e descreva o que ficou de fora e como faria. Preferimos menos itens bem resolvidos a todos pela metade.
-
 ---
 
 ## Como rodar
